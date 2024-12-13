@@ -9,7 +9,8 @@
   * Point d'accès de l'API Features de démo de prodige :  https://admin-test.prodige-ecolab.fr/api/ogc-features
 * ProConnect :
   * OneGeo Suite : https://rec.onegeosuite.fr/login/fr/signin/?next=
-  * Prodige : https://catalogue-test.prodige-ecolab.fr/ (puis depuis le lien s'identifier)
+  * Prodige : https://catalogue-test.prodige-ecolab.fr/ (puis depuis le lien s'identifier)<br>
+Il reste un problème de configuration pour ProConnect qu'Alkante espère régler d'ici le codesprint du 17/12/2024.
 
 ## Codesprint le 17/12/2024
 
