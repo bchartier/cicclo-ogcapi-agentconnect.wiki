@@ -3,10 +3,13 @@
 * API Features de l'OGC :
   * Client mviewer développé par JDev pour la communauté geOrchestra : https://gis.jdev.fr/mviewerjdev/?config=demo/addlayers.xml#
   * Client carto de démo de OneGeo Suite : https://rec.onegeosuite.fr/maps/#/map/348
+  * Client carto de démo de Prodige : https://carto-test.prodige-ecolab.fr/1/demo_ogcapi.map (utiliser le bouton + pour ajouter une URL de collection)
   * Point d'accès de l'API Features de démo de geOrchestra (extension GeoServer) : https://demo.georchestra.org/geoserver/ogc/features/v1/
   * Point d'accès de l'API Features de démo de OneGeo Suite (extension GeoServer) : https://rec.onegeosuite.fr/geoserver/ogc/features/v1/collections
+  * Point d'accès de l'API Features de démo de prodige :  https://admin-test.prodige-ecolab.fr/api/ogc-features
 * ProConnect :
   * OneGeo Suite : https://rec.onegeosuite.fr/login/fr/signin/?next=
+  * Prodige : https://catalogue-test.prodige-ecolab.fr/ (puis depuis le lien s'identifier)
 
 ## Codesprint le 17/12/2024
 
