@@ -53,7 +53,7 @@ Le lien de la visio est celui utilisé habituellement pour les réunions du coll
 
 ### Cas d'usage à tester
 
-Les cas d'usage des cahiers des charges sont reproduits dans cette page : 
+Les cas d'usage des cahiers des charges sont reproduits dans cette page : [[Cas d'usage]]
 
 
 
